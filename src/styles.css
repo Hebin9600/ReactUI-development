@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-bg {
+  background: linear-gradient(145deg, #f6f8fb 0%, #e8efff 100%);
+}
+
+.flow-card {
+  width: 100%;
+  max-width: 520px;
+  border: 0;
+  border-radius: 1rem;
+}
+
+@media (max-width: 480px) {
+  .flow-card {
+    max-width: 100%;
+    border-radius: 0.75rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .flow-card {
+    max-width: 580px;
+  }
+}
